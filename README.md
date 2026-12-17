@@ -8,6 +8,7 @@
 |---|---|
 | [dev-rules](./dev-rules/SKILL.md) | 通用开发规则：初始化检查、任务分流、安全风险提示、worktree 隔离、文档归属、提交禁令（含提交前敏感信息检查）、收尾审查、子任务派发，共八条，不限技术栈。附带 `merge-back.mjs`，用于把 worktree 里的改动串行回流到主工作区。 |
 | [fork-dev-workflow](./fork-dev-workflow/SKILL.md) | GitHub fork 个人开发流程：在已拉取的 fork 仓库中初始化个人分支（默认 `liaocl`）、写入 AGENTS.md 分支与打包约定、按环境情况生成打包脚本、在 README 顶部声明上游差异与 AI 开发免责说明。手动触发，不改主分支、不自动提交。 |
+| [phase-model-selector](./phase-model-selector/SKILL.md) | 阶段模型选择：手动点名触发，检查当前所有可用模型，结合能力与价格为需求设计、计划编写、代码实施、调试、代码审查等阶段给出主选与备选方案，输出供用户确认或调整，确认前不实施。 |
 
 ## 目录结构
 
@@ -20,7 +21,9 @@
 │   └── scripts/
 │       ├── merge-back.mjs        # worktree 改动回流脚本
 │       └── merge-back.test.mjs   # 对应的回归测试（node:test）
-└── fork-dev-workflow/
+├── fork-dev-workflow/
+│   └── SKILL.md
+└── phase-model-selector/
     └── SKILL.md
 ```
 
